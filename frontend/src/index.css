@@ -1,0 +1,501 @@
+/* .signup-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  box-sizing: border-box;
+  background: #f4f6f8;
+  font-family: Arial, sans-serif;
+}
+
+.signup-page h1 {
+  margin-bottom: 24px;
+  color: #222;
+}
+
+.signup-page form {
+  width: 100%;
+  max-width: 400px;
+  padding: 32px;
+  box-sizing: border-box;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.signup-page form > div {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.signup-page label {
+  margin-bottom: 7px;
+  color: #333;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.signup-page input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.signup-page input:focus {
+  outline: none;
+  border-color: #4a72e8;
+}
+
+.signup-page button {
+  width: 100%;
+  padding: 12px;
+  border: 0;
+  border-radius: 5px;
+  background: #4a72e8;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.signup-page button:hover {
+  background: #365bd0;
+}
+
+.signup-page form span {
+  display: block;
+  margin-top: 18px;
+  color: #555;
+  font-size: 14px;
+  text-align: center;
+}
+
+.signup-page a {
+  color: #4a72e8;
+  text-decoration: none;
+}
+
+.signup-page a:hover {
+  text-decoration: underline;
+}
+
+/* .user-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin: 24px auto;
+  padding: 20px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.user-section h1 {
+  margin: 3;
+  text-align: center;
+  color: #1f2937;
+  font-size: 1.5rem;
+}
+
+.user-section button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.user-section button:hover {
+  background: #1d4ed8;
+} */
+
+.user-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 16px 20px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.user-section h1 {
+  margin: 0;
+  color: #1f2937;
+  font-size: 1.5rem;
+}
+
+.user-section button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 5px;
+  background: #2563eb;
+  color: white;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.user-section button:hover {
+  background: #1d4ed8;
+}
+
+/* Expense-table css */
+
+.expense-list {
+  width: 100%;
+  max-width: 600px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.expense-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+}
+
+.expense-description {
+  flex: 1;
+  color: #333;
+}
+
+.expense-amount {
+  font-weight: 600;
+  color: #222;
+}
+
+.delete-button {
+  border: none;
+  border-radius: 5px;
+  padding: 6px 10px;
+  background: #ef4444;
+  color: white;
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  background: #dc2626;
+}
+
+
+
+/* Expense summary */
+.amounts-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  margin-top: 16px;
+  padding: 16px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  color: #334155;
+  font-weight: 600;
+}
+
+.income-amount {
+  color: #16a34a;
+}
+
+.expense-amount {
+  color: #dc2626;
+} */
+
+/* Base styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f4f6f8;
+  color: #1f2937;
+  font-family: Arial, sans-serif;
+}
+
+/* Signup page */
+.signup-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.signup-page h1 {
+  margin: 0 0 24px;
+  text-align: center;
+}
+
+.signup-page form {
+  width: 100%;
+  max-width: 400px;
+  padding: 32px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgb(15 23 42 / 10%);
+}
+
+.signup-page form > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 18px;
+}
+
+.signup-page label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.signup-page input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.signup-page input:focus {
+  outline: 3px solid rgb(37 99 235 / 18%);
+  border-color: #2563eb;
+}
+
+.signup-page button,
+.user-section button,
+.delete-button {
+  border: 0;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.signup-page button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  background: #2563eb;
+}
+
+.signup-page button:hover,
+.user-section button:hover {
+  background: #1d4ed8;
+}
+
+.signup-page form span {
+  display: block;
+  margin-top: 18px;
+  text-align: center;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.signup-page a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.signup-page a:hover {
+  text-decoration: underline;
+}
+
+/* Dashboard layout
+   Wrap the user section, expense form, and expense list in .dashboard */
+.dashboard {
+  width: min(1100px, calc(100% - 32px));
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) minmax(280px, 1.2fr) minmax(260px, 1fr);
+  align-items: start;
+  gap: 24px;
+}
+
+/* User section */
+.user-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.user-section h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 1.3;
+}
+
+.user-section button {
+  padding: 10px 16px;
+  border-radius: 6px;
+  background: #2563eb;
+}
+
+/* Expense form: add className="expense-form" to your form */
+.expense-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 28px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgb(15 23 42 / 10%);
+}
+
+.expense-form > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.expense-form label {
+  font-weight: 600;
+}
+
+.expense-form input {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.expense-form input:focus {
+  outline: 3px solid rgb(37 99 235 / 18%);
+  border-color: #2563eb;
+}
+
+.expense-form button {
+  padding: 12px;
+  border: 0;
+  border-radius: 6px;
+  background: #2563eb;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.expense-form button:hover {
+  background: #1d4ed8;
+}
+
+/* Expense list */
+.expense-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.expense-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgb(15 23 42 / 5%);
+}
+
+.expense-description {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.expense-amount {
+  color: #dc2626;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.delete-button {
+  flex: 0 0 auto;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: #2563eb;
+}
+
+.delete-button:hover {
+  background: #1d4ed8;
+}
+
+/* Balance and income/expense summary */
+.balance {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.amounts-container {
+  display: flex;
+  justify-content: space-around;
+  gap: 16px;
+  margin-top: 16px;
+  padding: 16px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.income-amount {
+  color: #16a34a;
+  font-weight: 700;
+}
+
+.amounts-container .expense-amount {
+  color: #dc2626;
+}
+
+/* Smaller screens */
+@media (max-width: 850px) {
+  .dashboard {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .user-section {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+    margin: 24px auto;
+  }
+
+  .user-section {
+    grid-column: auto;
+  }
+
+  .expense-form {
+    padding: 22px;
+  }
+}
